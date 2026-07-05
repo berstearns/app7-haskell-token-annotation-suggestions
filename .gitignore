@@ -1,0 +1,16 @@
+# secrets — never commit
+.env
+deploy/.env
+*.keystore.real
+*.jks
+
+# build artifacts / caches
+build/
+.gradle/
+.kotlin/
+.cxx/
+__pycache__/
+local.properties
+
+# agent/session state
+.claude/
